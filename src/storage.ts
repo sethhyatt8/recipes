@@ -1,7 +1,7 @@
 import type { Recipe } from './types'
 import { seedRecipes } from './seed'
 
-const STORAGE_KEY = 'kitchen-notes-recipes-v2'
+const STORAGE_KEY = 'kitchen-notes-recipes-v3'
 
 export function loadRecipes(): Recipe[] {
   try {
