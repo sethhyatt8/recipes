@@ -174,8 +174,15 @@
   color: #f5faf6;
 }
 
+.detail-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
 .block {
   margin-top: 0.65rem;
+  min-height: 0;
 }
 
 .block h2 {
@@ -365,8 +372,20 @@
 }
 
 @media (min-width: 720px) {
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow: hidden;
+  }
+
   .app {
-    padding-top: 1rem;
+    max-width: min(1100px, 100%);
+    height: 100dvh;
+    min-height: 100dvh;
+    overflow: hidden;
+    padding: 1rem 1.5rem 0.85rem;
+    gap: 0.35rem;
   }
 
   .atmosphere {
@@ -374,5 +393,181 @@
       radial-gradient(ellipse 50% 40% at 50% -5%, rgba(47, 107, 79, 0.16), transparent 55%),
       radial-gradient(ellipse 40% 30% at 70% 10%, rgba(196, 138, 42, 0.12), transparent 50%),
       linear-gradient(180deg, #f4f7f3 0%, var(--paper) 45%, #dce6dd 100%);
+  }
+
+  .topbar {
+    padding: 0.15rem 0 0;
+  }
+
+  .brand {
+    font-size: 1.65rem;
+  }
+
+  .main {
+    min-height: 0;
+    overflow: hidden;
+    padding: 0.15rem 0 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .panel {
+    min-height: 0;
+    flex: 1;
+    gap: 0.65rem;
+  }
+
+  .page-title {
+    font-size: 1.35rem;
+  }
+
+  .lede {
+    margin: -0.2rem 0 0;
+    font-size: 0.95rem;
+  }
+
+  .recipe-list {
+    margin: 0;
+    gap: 0;
+    overflow: auto;
+  }
+
+  .recipe-row {
+    padding: 0.7rem 0.15rem 0.7rem 0;
+  }
+
+  .recipe-row-title {
+    font-size: 1.15rem;
+  }
+
+  .detail {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    height: 100%;
+    gap: 0.55rem;
+  }
+
+  .detail-top {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      'back batch'
+      'title batch';
+    align-items: end;
+    column-gap: 1.25rem;
+    row-gap: 0.25rem;
+  }
+
+  .detail-top .back {
+    grid-area: back;
+    margin: 0;
+  }
+
+  .detail-top .recipe-title {
+    grid-area: title;
+    margin: 0;
+    font-size: clamp(1.5rem, 2.4vw, 2rem);
+  }
+
+  .detail-top .batch {
+    grid-area: batch;
+    margin: 0;
+    align-items: flex-end;
+  }
+
+  .batch-toggles {
+    width: min(17rem, 42vw);
+  }
+
+  .batch-btn {
+    min-height: 2.25rem;
+    font-size: 0.95rem;
+  }
+
+  .detail-body {
+    display: grid;
+    grid-template-columns: minmax(14rem, 0.9fr) minmax(18rem, 1.2fr);
+    gap: 1.5rem 2rem;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .detail-body .block {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .detail-body .block h2 {
+    margin-bottom: 0.45rem;
+    flex: none;
+  }
+
+  .ingredients,
+  .instructions {
+    gap: 0.4rem;
+    overflow: auto;
+    min-height: 0;
+    padding-right: 0.35rem;
+  }
+
+  .ingredients li,
+  .instructions li {
+    font-size: 0.98rem;
+    line-height: 1.35;
+  }
+
+  .danger-btn {
+    margin-top: 0;
+    font-size: 0.9rem;
+  }
+
+  .form {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    gap: 0.75rem 1.25rem;
+    margin: 0;
+  }
+
+  .form .field:nth-child(1) {
+    grid-column: 1 / -1;
+  }
+
+  .form .field:nth-child(2),
+  .form .field:nth-child(3) {
+    min-height: 0;
+  }
+
+  .form .field textarea {
+    height: 100%;
+    min-height: 0;
+    resize: none;
+  }
+
+  .form .primary-btn {
+    grid-column: 1 / -1;
+    margin: 0;
+    justify-self: start;
+    min-width: 12rem;
+  }
+
+  .tabs {
+    position: static;
+    transform: none;
+    width: auto;
+    max-width: 22rem;
+    margin: 0 auto;
+    padding: 0.35rem 0 0.15rem;
+    background: transparent;
+    backdrop-filter: none;
+  }
+
+  .tab {
+    min-height: 2.45rem;
   }
 }
