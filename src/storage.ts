@@ -12,7 +12,14 @@ export function loadRecipes(): Recipe[] {
     }
     const parsed = JSON.parse(raw) as Recipe[]
     if (!Array.isArray(parsed)) return seedRecipes
-    return parsed
+
+    const existingIds = new Set(parsed.map((recipe) => recipe.id))
+    const missing = seedRecipes.filter((recipe) => !existingIds.has(recipe.id))
+    if (missing.length === 0) return parsed
+
+    const merged = [...parsed, ...missing]
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(merged))
+    return merged
   } catch {
     return seedRecipes
   }

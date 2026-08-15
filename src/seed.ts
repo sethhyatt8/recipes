@@ -47,4 +47,25 @@ export const seedRecipes: Recipe[] = [
     ],
     createdAt: 2,
   },
+  {
+    id: 'basic-basil-pesto',
+    title: 'Basic Basil Pesto',
+    ingredients: [
+      '1/2 cup toasted pine nuts',
+      '2 tablespoons fresh lemon juice',
+      '1 small garlic clove',
+      '1/4 teaspoon sea salt',
+      'Freshly ground black pepper',
+      '2 cups basil leaves',
+      '1/4 cup extra-virgin olive oil, plus more for a smoother pesto',
+      '1/4 cup freshly grated Parmesan cheese, optional',
+    ],
+    instructions: [
+      'In a food processor, combine the pine nuts, lemon juice, garlic, salt, and pepper and pulse until well chopped.',
+      'Add the basil and pulse until combined.',
+      'With the food processor running, drizzle in the olive oil and pulse until combined.',
+      'Add the Parmesan, if using, and pulse briefly. For a smoother pesto, add more olive oil.',
+    ],
+    createdAt: 3,
+  },
 ]
