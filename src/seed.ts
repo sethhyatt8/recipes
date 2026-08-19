@@ -86,4 +86,25 @@ export const seedRecipes: Recipe[] = [
     ],
     createdAt: 4,
   },
+  {
+    id: 'roasted-tomato-corn-garlic-salsa',
+    title: 'Roasted Tomato, Corn, & Garlic Salsa',
+    ingredients: [
+      '4 large Roma tomatoes, halved lengthwise',
+      '1 cup corn kernels (fresh from the cob, or thawed frozen)',
+      '2 jalapeños, stems removed and halved (seed for less heat)',
+      '4 whole garlic cloves, peeled',
+      '1 tbsp olive oil',
+      'Juice of 1 large lime',
+      '1/2 tsp ground cumin',
+      'Salt to taste',
+    ],
+    instructions: [
+      'Preheat the broiler to high (or heat a grill to high). Toss the halved tomatoes, jalapeños, and garlic in a little olive oil. Place skin-side up on a baking sheet. Broil 5–7 minutes until the tomato and pepper skins are blackened and blistered. Watch the garlic so it softens but does not burn.',
+      'Meanwhile, heat a dry skillet (cast iron works best) over high heat. Add the corn in a single layer. Let sit 2–3 minutes until it starts to char and pop, then stir and char the other sides. Remove from heat.',
+      'Transfer the roasted tomatoes, jalapeños, garlic, and any pan juices to a food processor or blender. Add the lime juice, cumin, and a pinch of salt. Pulse until chunky.',
+      'Pour the tomato base into a serving bowl. Stir in the charred corn by hand so it stays whole. Taste and add more salt or lime juice if needed.',
+    ],
+    createdAt: 5,
+  },
 ]
