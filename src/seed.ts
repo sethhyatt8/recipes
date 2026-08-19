@@ -68,4 +68,22 @@ export const seedRecipes: Recipe[] = [
     ],
     createdAt: 3,
   },
+  {
+    id: 'peach-fresh-basil-salsa',
+    title: 'Peach & Fresh Basil Salsa',
+    ingredients: [
+      '3 ripe peaches, pitted and diced',
+      '1 red bell pepper, finely diced',
+      '1 jalapeño, seeded and minced',
+      '1/4 cup fresh basil leaves, finely chiffonaded',
+      'Juice of 1 lime',
+      '1 tbsp honey',
+      'Pinch of sea salt',
+    ],
+    instructions: [
+      'Toss all ingredients together in a medium bowl.',
+      'Let sit for 15 minutes before serving so the flavors can marry.',
+    ],
+    createdAt: 4,
+  },
 ]
