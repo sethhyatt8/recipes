@@ -107,4 +107,21 @@ export const seedRecipes: Recipe[] = [
     ],
     createdAt: 5,
   },
+  {
+    id: 'flank-steak-marinade',
+    title: 'Flank Steak Marinade',
+    ingredients: [
+      '1/3 cup olive oil',
+      '1/4 cup fresh orange juice',
+      '2 tbsp lime juice',
+      '1 tbsp lemon juice',
+      '3 minced garlic cloves',
+      '1 tsp dried oregano',
+      '1/2 tsp ground cumin',
+      'Salt',
+      'Black pepper',
+    ],
+    instructions: [],
+    createdAt: 6,
+  },
 ]

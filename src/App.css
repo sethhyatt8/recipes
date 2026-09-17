@@ -492,6 +492,11 @@
     overflow: hidden;
   }
 
+  .detail-body.ingredients-only {
+    grid-template-columns: 1fr;
+    max-width: 28rem;
+  }
+
   .detail-body .block {
     margin: 0;
     display: flex;

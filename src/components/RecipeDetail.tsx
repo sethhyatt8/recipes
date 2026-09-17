@@ -40,7 +40,7 @@ export function RecipeDetail({ recipe, onBack, onDelete }: Props) {
         </div>
       </div>
 
-      <div className="detail-body">
+      <div className={recipe.instructions.length > 0 ? 'detail-body' : 'detail-body ingredients-only'}>
         <section className="block">
           <h2>Ingredients</h2>
           <ul className="ingredients">
@@ -50,17 +50,19 @@ export function RecipeDetail({ recipe, onBack, onDelete }: Props) {
           </ul>
         </section>
 
-        <section className="block">
-          <h2>Instructions</h2>
-          <ol className="instructions">
-            {recipe.instructions.map((step, index) => (
-              <li key={`${index}-${step}`}>
-                <span className="step-num">{index + 1}</span>
-                <span>{step}</span>
-              </li>
-            ))}
-          </ol>
-        </section>
+        {recipe.instructions.length > 0 && (
+          <section className="block">
+            <h2>Instructions</h2>
+            <ol className="instructions">
+              {recipe.instructions.map((step, index) => (
+                <li key={`${index}-${step}`}>
+                  <span className="step-num">{index + 1}</span>
+                  <span>{step}</span>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
       </div>
 
       <button type="button" className="danger-btn" onClick={onDelete}>
