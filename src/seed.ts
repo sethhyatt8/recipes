@@ -124,4 +124,25 @@ export const seedRecipes: Recipe[] = [
     instructions: [],
     createdAt: 6,
   },
+  {
+    id: 'strawberry-pie',
+    title: 'Strawberry Pie',
+    ingredients: [
+      'Enough sliced strawberries to fill two pie crusts',
+      '2 cooked pie crusts',
+      '1 cup sugar',
+      '2 tbsp cornstarch',
+      '1 cup water',
+      '4 tbsp Strawberry Jello powder',
+      'Whipped cream or vanilla ice cream, for serving',
+    ],
+    instructions: [
+      'Mix sugar and cornstarch in a saucepan. Add water and bring to a boil.',
+      'Take off heat and stir in Strawberry Jello powder.',
+      'Cool 1/2 hour, then refrigerate for 20 minutes.',
+      'When gelled enough, fold in the strawberries and put in the pie shells.',
+      'Chill. Serve with whipped cream or vanilla ice cream. Makes two pies.',
+    ],
+    createdAt: 7,
+  },
 ]
